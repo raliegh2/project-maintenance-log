@@ -1,10 +1,10 @@
 # Latest automated maintenance inventory
 
-Bogota date: 2026-11-27. Collected at 2026-11-27T22:41:14.902434+00:00.
+Bogota date: 2026-11-28. Collected at 2026-11-28T21:43:21.147630+00:00.
 
 Generated automatically. These observations are not a security assessment or proof of daily manual coding.
 
-[JSON evidence](reports/2026-11-27.json)
+[JSON evidence](reports/2026-11-28.json)
 
 | Public repository | Default branch | README | Security policy | License | Commit lookup |
 | --- | --- | --- | --- | --- | --- |
