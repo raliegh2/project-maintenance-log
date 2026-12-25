@@ -1,0 +1,41 @@
+{
+  "date_bogota": "2026-12-25",
+  "collected_at_utc": "2026-12-25T19:49:44.547373+00:00",
+  "generated_by": "automated GitHub Actions/public metadata collector",
+  "scope": "Public repository inventory; not a security assessment or manual coding activity",
+  "repositories": [
+    {
+      "repository": "raliegh2/church-care-hub",
+      "url": "https://github.com/raliegh2/church-care-hub",
+      "availability": "public metadata retrieved",
+      "default_branch": "main",
+      "latest_commit_sha": "c12254567453da036160833d780625c067620ce2",
+      "commit_lookup_error": null,
+      "license": null,
+      "readme": "present",
+      "security_policy": "absent"
+    },
+    {
+      "repository": "raliegh2/cyventura",
+      "url": "https://github.com/raliegh2/cyventura",
+      "availability": "public metadata retrieved",
+      "default_branch": "main",
+      "latest_commit_sha": "a35c032071b167460cde181310a4b730d1e1db20",
+      "commit_lookup_error": null,
+      "license": null,
+      "readme": "present",
+      "security_policy": "absent"
+    },
+    {
+      "repository": "raliegh2/raliegh-cybersecurity-portfolio",
+      "url": "https://github.com/raliegh2/raliegh-cybersecurity-portfolio",
+      "availability": "public metadata retrieved",
+      "default_branch": "main",
+      "latest_commit_sha": "655964a8868e0be6c36b0efcdc6df2fdc367662a",
+      "commit_lookup_error": null,
+      "license": null,
+      "readme": "present",
+      "security_policy": "absent"
+    }
+  ]
+}
